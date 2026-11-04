@@ -9,8 +9,13 @@ Dynamic Tools offers both an API and an Addon system. If all you're trying to do
 
 # Creating an Addon:
 
+## Project Setup:
 First, create a new, blank, Java Project in your IDE of choice. Then you must add PaperMC and Dynamic Tools to your new java project's dependencies:
 
-## Maven:
+### Maven:
 
-## Gradle:
+### Gradle:
+
+## Example Addon:
+You can find a premade Example Addon [HERE](https://github.com/MidenTheDev/DynamicTools-ExampleAddon) that demonstrates the three kinds of Modifiers you can create and how to register them. If your new Addon isn't loading properly or isn't working as intended, check your code against the Example to make sure you didn't leave out any important 
+parts.
