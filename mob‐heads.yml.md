@@ -1,0 +1,2 @@
+# Overview:
+The mob-heads.yml file serves as the provider for the custom player heads used by the built-in Beheading modifier. For most users, you can leave this alone. However, if you want to change the appearance of some of the mob heads, you can do so within this file.
